@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/airqualityquiz/static/css/main.b4b46529.css",
-    "main.js": "/airqualityquiz/static/js/main.a0c00771.js",
+    "main.js": "/airqualityquiz/static/js/main.f49a2612.js",
     "index.html": "/airqualityquiz/index.html",
     "main.b4b46529.css.map": "/airqualityquiz/static/css/main.b4b46529.css.map",
-    "main.a0c00771.js.map": "/airqualityquiz/static/js/main.a0c00771.js.map"
+    "main.f49a2612.js.map": "/airqualityquiz/static/js/main.f49a2612.js.map"
   },
   "entrypoints": [
     "static/css/main.b4b46529.css",
-    "static/js/main.a0c00771.js"
+    "static/js/main.f49a2612.js"
   ]
 }
